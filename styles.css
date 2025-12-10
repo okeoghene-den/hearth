@@ -1,0 +1,47 @@
+body {
+background:black;
+    
+}
+
+h1 { 
+width: 150px; 
+/* hi */
+/* aspect-ratio: 1;  */
+
+
+ --_m: radial-gradient(#000 69%,#0000 70%) 84.5%/50%; 
+ -webkit-mask-box-image: var(--_m); 
+ 
+ mask-border: var(--_m);
+  clip-path: polygon(-41% 0,50% 91%, 141% 0); } 
+  
+  
+
+p{
+    padding-top:0px;
+    padding-left:8px;
+    
+}
+.heart{
+padding:15px;
+text-align:center;
+  position: fixed;
+  font-size: 1.5rem;
+  top: -5vh;
+ 
+  transform: translateY(0);
+  animation: fall 3s linear forwards;
+}
+
+@keyframes fall {
+  from {
+     transform: translateY(0vh) translateX(-10vw); 
+  }
+  to {
+     transform: translateY(105vh) translateX(10vw); 
+  }
+  }
+
+.ht{
+    font-size:50px;
+}

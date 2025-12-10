@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <script>
+        var h = prompt("please enter your name &  see magic");
+
+        function createHeart() {
+            const heart = document.createElement("h1");
+
+            heart.classList.add("heart");
+
+            function color() {
+                var randomColor =
+                    "#" + Math.floor(Math.random() * 16777215).toString(16);
+                heart.style.color = randomColor;
+            }
+            setInterval(color, 300);
+
+            function i() {
+                f = "#" + Math.floor(Math.random() * 16777215).toString(16);
+            }
+            setInterval(i, 500);
+            function i1() {
+                ff = "#" + Math.floor(Math.random() * 16777215).toString(16);
+            }
+            setInterval(i1, 600);
+            fff = "#" + Math.floor(Math.random() * 16777215).toString(16);
+
+            ffff = Math.floor(Math.random() * 360);
+
+            heart.style.background = `linear-gradient(${ffff}deg ${f},${ff},${fff})`;
+
+            let hexString = "0123456789abcdef";
+
+            let rand = () => {
+                let hexCode = "#";
+                for (i = 0; i < 6; i++) {
+                    hexCode += hexString[Math.floor(Math.random() * hexString.length)];
+                }
+                return hexCode;
+            };
+
+            let f1 = rand();
+            let f2 = rand();
+            let f3 = rand();
+            let f4 = Math.floor(Math.random() * 360);
+            heart.style.background = `linear - gradient(${f4}deg, ${f1}, ${f2}, ${f3})`;
+
+            heart.style.left = Math.random() * 100 + "vw";
+            heart.style.animationDuration = Math.random() * 2 + 3 + "s";
+            function gt() {
+                heart.classList.toggle("ht");
+            }
+            setInterval(gt, 500);
+
+            heart.innerText = h;
+
+            document.body.appendChild(heart);
+        }
+        setInterval(createHeart, 1000);
+    </script>
+</body>
+
+</html>
